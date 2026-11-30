@@ -193,40 +193,40 @@ Sunday                   798 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 13 hrs 46 mins      ██████████░░░░░░░░░░░░░░░   38.35 % 
-Go                       10 hrs 33 mins      ███████░░░░░░░░░░░░░░░░░░   29.37 % 
-Other                    2 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
-TypeScript               2 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
-Text                     1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
+Markdown                 12 hrs 22 mins      █████████░░░░░░░░░░░░░░░░   34.17 % 
+Go                       11 hrs 1 min        ████████░░░░░░░░░░░░░░░░░   30.42 % 
+Other                    2 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
+TypeScript               2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+Vue                      1 hr 49 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
 
 🔥 Editors: 
-Claude Code              33 hrs 38 mins      ███████████████████████░░   93.65 % 
-VS Code                  2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+Claude Code              33 hrs 27 mins      ███████████████████████░░   92.36 % 
+VS Code                  2 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 hrs 13 mins (95.26%)
+⏱ AI Coding Time: 34 hrs 5 mins (94.09%)
 
-✍️ 15,536 lines written by AI, 287 lines written by hand (98.19% AI-written)
+✍️ 15,773 lines written by AI, 234 lines written by hand (98.54% AI-written)
 
-🔤 39,937,225 Input Tokens, 6,766,955 Output Tokens
+🔤 40,316,555 Input Tokens, 6,739,205 Output Tokens
 
-💵 $585.41 Estimated AI Cost This Week
+💵 $587.84 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 297 AI Prompts
+🧠 38 AI Sessions, 339 AI Prompts
 
-Opus                     13,677 lines        █████████████████████░░░░   85.39 % 
-Fable                    2,340 lines         ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+Opus                     13,920 lines        █████████████████████░░░░   85.61 % 
+Fable                    2,340 lines         ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.19% of written lines came from AI
-📄 Detailed Prompter — average 579 characters per prompt
+🤖 AI-Driven — 98.54% of written lines came from AI
+📄 Detailed Prompter — average 559 characters per prompt
 🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 2.6% of changed lines were hand-edited
+🚀 High AI Trust — 2.24% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Vue** 
@@ -242,7 +242,7 @@ C++                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 14:18:10 UTC
+ Last Updated on 30/11/2026 16:17:58 UTC
 <!--END_SECTION:waka-->
 
 </br>
