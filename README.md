@@ -193,38 +193,38 @@ Sunday                   798 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Go                       14 hrs 52 mins      ████████░░░░░░░░░░░░░░░░░   33.33 % 
-Markdown                 13 hrs 32 mins      ████████░░░░░░░░░░░░░░░░░   30.31 % 
-SQL                      3 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
-Vue                      2 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
-Other                    2 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Markdown                 13 hrs 21 mins      ████████░░░░░░░░░░░░░░░░░   32.93 % 
+Go                       12 hrs 49 mins      ████████░░░░░░░░░░░░░░░░░   31.60 % 
+SQL                      2 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
+Vue                      2 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
+Other                    2 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
 
 🔥 Editors: 
-Claude Code              42 hrs 2 mins       ████████████████████████░   94.15 % 
-VS Code                  2 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
+Claude Code              37 hrs 57 mins      ███████████████████████░░   93.53 % 
+VS Code                  2 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 43 hrs 13 mins (96.8%)
+⏱ AI Coding Time: 39 hrs 5 mins (96.32%)
 
-✍️ 26,425 lines written by AI, 49 lines written by hand (99.81% AI-written)
+✍️ 23,517 lines written by AI, 67 lines written by hand (99.72% AI-written)
 
-🔤 47,435,049 Input Tokens, 8,357,227 Output Tokens
+🔤 44,649,817 Input Tokens, 7,912,026 Output Tokens
 
-💵 $803.45 Estimated AI Cost This Week
+💵 $738.74 Estimated AI Cost This Week
 
-🧠 52 AI Sessions, 458 AI Prompts
+🧠 54 AI Sessions, 444 AI Prompts
 
-Opus                     27,023 lines        █████████████████████████   100.00 % 
+Opus                     24,278 lines        █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.81% of written lines came from AI
-📄 Detailed Prompter — average 550 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 0.41% of changed lines were hand-edited
+🤖 AI-Driven — 99.72% of written lines came from AI
+📄 Detailed Prompter — average 515 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 0.58% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Vue** 
@@ -240,7 +240,7 @@ C++                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 13:13:16 UTC
+ Last Updated on 05/12/2026 21:53:34 UTC
 <!--END_SECTION:waka-->
 
 </br>
