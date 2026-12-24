@@ -166,7 +166,7 @@
 
 <h2 align="center">🕑 WakaTime</h2>
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-687%20hrs%2026%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-690%20hrs%2040%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -193,38 +193,38 @@ Sunday                   812 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Go                       11 hrs 36 mins      ████████░░░░░░░░░░░░░░░░░   32.96 % 
-Markdown                 8 hrs 26 mins       ██████░░░░░░░░░░░░░░░░░░░   23.99 % 
-TypeScript               3 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
-Vue                      3 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
-SQL                      1 hr 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
+Go                       8 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   27.78 % 
+Markdown                 7 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
+TypeScript               4 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
+Vue                      3 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
+SQL                      1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
 
 🔥 Editors: 
-Claude Code              30 hrs 37 mins      ██████████████████████░░░   87.01 % 
-VS Code                  4 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
+Claude Code              27 hrs 31 mins      █████████████████████░░░░   85.77 % 
+VS Code                  4 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 hrs 42 mins (95.79%)
+⏱ AI Coding Time: 30 hrs 24 mins (94.78%)
 
-✍️ 41,290 lines written by AI, 527 lines written by hand (98.74% AI-written)
+✍️ 39,443 lines written by AI, 342 lines written by hand (99.14% AI-written)
 
-🔤 20,642,393 Input Tokens, 4,505,207 Output Tokens
+🔤 19,332,307 Input Tokens, 4,045,041 Output Tokens
 
-💵 $453.99 Estimated AI Cost This Week
+💵 $416.87 Estimated AI Cost This Week
 
-🧠 64 AI Sessions, 652 AI Prompts
+🧠 61 AI Sessions, 586 AI Prompts
 
-Opus                     45,452 lines        █████████████████████████   100.00 % 
+Opus                     41,921 lines        █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.74% of written lines came from AI
-📄 Detailed Prompter — average 607 characters per prompt
+🤖 AI-Driven — 99.14% of written lines came from AI
+📄 Detailed Prompter — average 680 characters per prompt
 🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 1.23% of changed lines were hand-edited
+🚀 High AI Trust — 0.91% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Vue** 
@@ -240,7 +240,7 @@ C++                      2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 18:57:31 UTC
+ Last Updated on 24/12/2026 00:09:19 UTC
 <!--END_SECTION:waka-->
 
 </br>
